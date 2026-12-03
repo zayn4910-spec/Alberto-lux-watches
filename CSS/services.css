@@ -1,0 +1,780 @@
+
+/* LUXURY BLACK & GOLD BACKGROUND */
+body {
+    background:
+        radial-gradient(
+            circle at 75% 30%,
+            rgba(212, 175, 55, 0.20),
+            transparent 40%
+        ),
+        radial-gradient(
+            circle at 15% 80%,
+            rgba(212, 175, 55, 0.10),
+            transparent 45%
+        ),
+        linear-gradient(
+            135deg,
+            #050505,
+            #191919,
+            #080808
+        );
+
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+
+
+
+/* nav bar */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    min-height: 85px;
+    background-color: #111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5%;
+    border-bottom: 2px solid goldenrod;
+    position: relative;
+    z-index: 1000;
+}
+
+/* LOGO */
+.navbar-logo img {
+    width: 75px;
+    height: 65px;
+    object-fit: contain;
+}
+
+/* NAVIGATION LINKS */
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 28px;
+}
+
+.nav-links li {
+    position: relative;
+}
+
+.nav-links a,
+.drop-btn {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.nav-links a:hover,
+.drop-btn:hover {
+    color: gold;
+}
+
+/* DROPDOWN */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 35px;
+    right: 0;
+    min-width: 190px;
+    background-color: #222;
+    border: 1px solid goldenrod;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 13px 15px;
+    font-size: 14px;
+}
+
+.dropdown-content a:hover {
+    background-color: #333;
+    color: gold;
+}
+
+/* DROPDOWN ACTIVE */
+.dropdown-content.show {
+    display: block;
+}
+
+/* MOBILE MENU BUTTON */
+.menu-btn {
+    display: none;
+    color: gold;
+    background: none;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* ==============================
+   RESPONSIVE NAVBAR
+============================== */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        gap: 0;
+        padding: 15px 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+        padding: 13px 0;
+    }
+
+    .dropdown-content {
+        position: static;
+        width: 100%;
+        margin-top: 12px;
+        box-shadow: none;
+    }
+
+    .dropdown-content a {
+        padding-left: 25px;
+    }
+
+    .drop-btn {
+        font-size: 15px;
+    }
+}
+
+/* ==============================
+   FOOTER STYLING
+============================== */
+
+.footer {
+    background-color: #111;
+    color: white;
+    padding: 50px 5% 20px;
+    border-top: 2px solid goldenrod;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px;
+}
+
+.footer-section h2 {
+    color: gold;
+    font-size: 28px;
+}
+
+.footer-section h5 {
+    color: goldenrod;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.footer-section h3 {
+    color: gold;
+    margin-bottom: 18px;
+}
+
+.footer-section p {
+    color: #ccc;
+    line-height: 1.7;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.footer-section a {
+    display: block;
+    color: #ccc;
+    text-decoration: none;
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
+
+.footer-section a:hover {
+    color: gold;
+    padding-left: 5px;
+}
+
+.footer-social {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.footer-social a {
+    color: gold;
+    text-decoration: none;
+    margin: 0 12px;
+    transition: 0.3s;
+}
+
+.footer-social a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #444;
+    margin-top: 30px;
+    padding-top: 20px;
+    color: #aaa;
+    font-size: 13px;
+}
+
+/* FOOTER RESPONSIVE */
+@media (max-width: 800px) {
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-social a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
+/* nav bar end */
+
+
+/* services code */
+
+
+/* ==============================
+   basic STYLING
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #111111;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+section {
+    padding: 75px 0;
+}
+
+.container {
+    width: 100%;
+    max-width: 1150px;
+    margin: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+
+/* ==============================
+   HEADINGS
+============================== */
+
+.section-subtitle {
+    display: block;
+    color: #d4af37;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.section-heading {
+    margin-bottom: 40px;
+}
+
+.section-heading h2,
+.service-intro h2,
+.why-content h2,
+.appointment-box h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    color: #f5d77a;
+    margin-bottom: 15px;
+}
+
+.section-heading p,
+.service-intro p {
+    color: #bbbbbb;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* ==============================
+   BUTTON
+============================== */
+
+.gold-btn {
+    display: inline-block;
+    background-color: #d4af37;
+    color: #111111;
+    padding: 12px 27px;
+    border: 1px solid #d4af37;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.gold-btn:hover {
+    background-color: transparent;
+    color: #d4af37;
+}
+
+
+/* ==============================
+   starting SECTION
+============================== */
+
+.service-hero {
+    min-height: 540px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.93),
+            rgba(0, 0, 0, 0.35)
+        ),
+        url("../images/watchmaker-workshop.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-subtitle {
+    color: #d4af37;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 62px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero-content p {
+    color: #dddddd;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 28px;
+}
+
+
+/* ==============================
+   INTRO SECTION
+============================== */
+
+.service-intro {
+    background-color: #171717;
+    padding: 65px 0;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.service-intro p {
+    max-width: 720px;
+    margin: auto;
+}
+
+
+/* ==============================
+   REPAIR SERVICES
+============================== */
+
+.repair-services {
+    background-color: #111111;
+}
+
+.repair-services .container {
+    max-width: 1100px;
+}
+
+/* Fixed three-card desktop layout */
+
+.repair-services .row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin: 0;
+}
+
+/* Override Bootstrap column widths */
+
+.repair-services .row > div {
+    flex: 0 0 330px;
+    width: 330px;
+    max-width: 330px;
+    padding: 0;
+    margin: 0;
+}
+
+.service-card {
+    width: 100%;
+    height: 100%;
+    max-width: 330px;
+    margin: auto;
+    background-color: #1b1b1b;
+    border: 1px solid rgba(212, 175, 55, 0.5);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.35s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: #d4af37;
+    box-shadow: 0 10px 25px rgba(212, 175, 55, 0.13);
+}
+
+.service-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.service-card-body {
+    padding: 20px 16px;
+    text-align: center;
+}
+
+.service-card-body h3 {
+    color: #e5c35c;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.service-card-body p {
+    color: #bbbbbb;
+    font-size: 12px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* ==============================
+   REPAIR PROCESS
+============================== */
+
+.repair-process {
+    background-color: #191919;
+}
+
+.process-card {
+    height: 100%;
+    padding: 28px 20px;
+    text-align: center;
+    background-color: #222222;
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: 9px;
+    transition: 0.3s ease;
+}
+
+.process-card:hover {
+    transform: translateY(-6px);
+    border-color: #d4af37;
+}
+
+.process-card span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    border: 1px solid #d4af37;
+    border-radius: 50%;
+    color: #d4af37;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.process-card h3 {
+    color: #f5d77a;
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.process-card p {
+    color: #bbbbbb;
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* ==============================
+   WHY CHOOSE US
+============================== */
+
+.why-choose {
+    background-color: #111111;
+}
+
+.why-image {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid rgba(212, 175, 55, 0.5);
+}
+
+.why-content p {
+    color: #bbbbbb;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 22px;
+}
+
+.why-content ul {
+    list-style: none;
+    padding: 0;
+}
+
+.why-content ul li {
+    color: #dddddd;
+    font-size: 14px;
+    margin-bottom: 15px;
+    padding-left: 28px;
+    position: relative;
+}
+
+.why-content ul li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #d4af37;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+
+/* ==============================
+   APPOINTMENT SECTION
+============================== */
+
+.appointment-section {
+    background-color: #191919;
+    padding: 80px 0;
+}
+
+.appointment-box {
+    max-width: 850px;
+    margin: auto;
+    padding: 45px;
+    background-color: #222222;
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+.appointment-box > p {
+    color: #bbbbbb;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.appointment-box .form-control,
+.appointment-box .form-select {
+    background-color: #151515;
+    border: 1px solid rgba(212, 175, 55, 0.5);
+    color: white;
+    padding: 13px 15px;
+    border-radius: 5px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+}
+
+.appointment-box .form-control::placeholder {
+    color: #999999;
+}
+
+.appointment-box .form-control:focus,
+.appointment-box .form-select:focus {
+    background-color: #151515;
+    border-color: #d4af37;
+    color: white;
+    box-shadow: 0 0 8px rgba(212, 175, 55, 0.2);
+}
+
+.appointment-box .form-select option {
+    background-color: #151515;
+    color: white;
+}
+
+.appointment-box textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.appointment-box button {
+    margin-top: 10px;
+}
+
+
+/* ==============================
+   TABLET RESPONSIVE
+============================== */
+
+@media (max-width: 1100px) {
+
+    .repair-services .row > div {
+        flex: 0 0 calc(50% - 13px);
+        width: calc(50% - 13px);
+        max-width: calc(50% - 13px);
+    }
+
+}
+
+@media (max-width: 991px) {
+
+    section {
+        padding: 60px 0;
+    }
+
+    .service-hero {
+        min-height: 460px;
+        padding: 60px 6%;
+    }
+
+    .section-heading h2,
+    .service-intro h2,
+    .why-content h2,
+    .appointment-box h2 {
+        font-size: 29px;
+    }
+
+    .why-image {
+        height: 330px;
+    }
+
+}
+
+
+/* ==============================
+   MOBILE RESPONSIVE
+============================== */
+
+@media (max-width: 767px) {
+
+    section {
+        padding: 50px 0;
+    }
+
+    .service-hero {
+        min-height: 430px;
+        background-position: center;
+    }
+
+    .hero-content h1 {
+        font-size: 39px;
+    }
+
+    .why-image {
+        height: 280px;
+    }
+
+    .appointment-box {
+        padding: 30px 20px;
+    }
+
+}
+
+@media (max-width: 575px) {
+
+    .repair-services .row > div {
+        flex: 0 0 100%;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .service-card {
+        max-width: 350px;
+    }
+
+    .hero-content h1 {
+        font-size: 33px;
+    }
+
+    .hero-content p {
+        font-size: 13px;
+    }
+
+    .section-heading h2,
+    .service-intro h2,
+    .why-content h2,
+    .appointment-box h2 {
+        font-size: 25px;
+    }
+
+    .appointment-box {
+        padding: 25px 15px;
+    }
+
+}
+
+
+/* services code ends */

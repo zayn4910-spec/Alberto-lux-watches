@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Alberto Watch Company</title>
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="../CSS/store.css">
+</head>
+
+<body>
+
+
+<!-- NAVBAR START -->
+<nav class="navbar">
+<a href="home.html" class="navbar-logo">
+    <img src="images/web logo2.png"
+         alt="Alberto Watch Company Logo">
+</a>
+    <!-- MOBILE MENU BUTTON -->
+    <button class="menu-btn" onclick="toggleMenu()">
+        ☰
+    </button>
+
+    <!-- NAVIGATION LINKS -->
+    <ul class="nav-links" id="navLinks">
+
+        <li><a href="home.html">Home</a></li>
+
+        <li><a href="products.html">Products</a></li>
+
+        <li><a href="technology.html">Technology</a></li>
+
+        <li><a href="about.html">About Us</a></li>
+
+        <li><a href="contact.html">Contact Us</a></li>
+
+        <!-- DROPDOWN -->
+        <li class="dropdown">
+
+            <button onclick="toggleDropdown()" class="drop-btn">
+                More Pages ▼
+            </button>
+
+            <div class="dropdown-content" id="dropdownMenu">
+
+  
+                <a href="compare.html">Compare Brands</a>
+
+                <a href="services.html">Repair & Services</a>
+
+                <a href="store.html">Store Locator</a>
+
+
+            </div>
+        </li>
+
+    </ul>
+
+</nav>
+<!-- NAVBAR END -->
+
+    <!-- store locator SECTION -->
+    <section class="store-hero">
+
+        <div class="hero-content">
+
+            <span class="hero-subtitle">ALBERTO WATCH COMPANY</span>
+
+            <h1>Find Your Nearest Watch Store</h1>
+
+            <p>
+                Explore trusted watch retailers and specialists
+                across Karachi. Discover your next timepiece
+                or find professional watch services.
+            </p>
+
+            <a href="#store-list" class="gold-btn">
+                Explore Stores
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="store-intro">
+
+        <div class="container text-center">
+
+            <span class="section-subtitle">EXPLORE LOCATIONS</span>
+
+            <h2>Discover Watch Stores Near You</h2>
+
+            <p>
+                Find established watch retailers and repair
+                specialists across Karachi. Explore their
+                locations and contact them before visiting.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- SEARCH SECTION -->
+    <section class="store-search">
+
+        <div class="container">
+
+            <div class="search-box">
+
+                <div class="search-heading">
+
+                    <span class="section-subtitle">FIND A STORE</span>
+
+                    <h2>Search Locations</h2>
+
+                </div>
+
+                <div class="search-input">
+
+                    <input
+                        type="text"
+                        id="storeSearch"
+                        placeholder="Search by store name or area..."
+                    >
+
+                    <button type="button" id="searchBtn">
+                        Search
+                    </button>
+
+                </div>
+
+                <p id="searchMessage"></p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- STORE LIST -->
+    <section class="store-list" id="store-list">
+
+        <div class="container">
+
+            <div class="section-heading text-center">
+
+                <span class="section-subtitle">OUR DIRECTORY</span>
+
+                <h2>Watch Stores in Karachi</h2>
+
+                <p>
+                    Explore these existing independent watch businesses.
+                </p>
+
+            </div>
+
+
+            <div class="store-grid" id="storeGrid">
+
+
+                <!-- STORE 1 -->
+                <div class="store-card"
+                     data-name="international watch company rolex service centre"
+                     data-area="saddar">
+
+                    <div class="store-card-top">
+                        <span class="store-number">01</span>
+                        <span class="store-type">Luxury Watches</span>
+                    </div>
+
+                    <div class="store-card-body">
+
+                        <h3>International Watch Company</h3>
+
+                        <p class="store-location">
+                            <span>📍</span>
+                            SB/5-14 Zaibunnisa Street,
+                            Saddar, Karachi, Pakistan
+                        </p>
+
+                        <p class="store-description">
+                            A luxury watch retailer and Rolex
+                            service location in Karachi.
+                        </p>
+
+                        <p class="store-phone">
+                            <span>☎</span>
+                            +92 21 33395361
+                        </p>
+
+                        <div class="store-buttons">
+
+                            <a href="tel:+922133395361"
+                               class="store-call">
+                                Call Store
+                            </a>
+
+                            <a href="https://www.google.com/maps/search/?api=1&query=SB%2F5-14+Zaibunnisa+Street+Saddar+Karachi+Pakistan"
+                               target="_blank"
+                               rel="noopener"
+                               class="store-direction">
+                                Directions
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- STORE 2 -->
+                <div class="store-card"
+                     data-name="new standard watch company"
+                     data-area="saddar">
+
+                    <div class="store-card-top">
+                        <span class="store-number">02</span>
+                        <span class="store-type">Watch Repair</span>
+                    </div>
+
+                    <div class="store-card-body">
+
+                        <h3>New Standard Watch Co.</h3>
+
+                        <p class="store-location">
+                            <span>📍</span>
+                            Shop G-61, Hongkong Shopping Mall,
+                            Saddar, Karachi, Pakistan
+                        </p>
+
+                        <p class="store-description">
+                            A watch retailer offering watch
+                            and clock repair and servicing.
+                        </p>
+
+                        <p class="store-phone">
+                            <span>☎</span>
+                            +92 300 2390300
+                        </p>
+
+                        <div class="store-buttons">
+
+                            <a href="tel:+923002390300"
+                               class="store-call">
+                                Call Store
+                            </a>
+
+                            <a href="https://www.google.com/maps/search/?api=1&query=Shop+G-61+Hongkong+Shopping+Mall+Saddar+Karachi+Pakistan"
+                               target="_blank"
+                               rel="noopener"
+                               class="store-direction">
+                                Directions
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- STORE 3 -->
+                <div class="store-card"
+                     data-name="sonraj"
+                     data-area="clifton">
+
+                    <div class="store-card-top">
+                        <span class="store-number">03</span>
+                        <span class="store-type">Luxury Watches</span>
+                    </div>
+
+                    <div class="store-card-body">
+
+                        <h3>Sonraj</h3>
+
+                        <p class="store-location">
+                            <span>📍</span>
+                            F-46 E Street, Block 4,
+                            Clifton, Karachi, Pakistan
+                        </p>
+
+                        <p class="store-description">
+                            A luxury watch and accessories
+                            retailer with after-sales services.
+                        </p>
+
+                        <p class="store-phone">
+                            <span>☎</span>
+                            +92 21 35802028
+                        </p>
+
+                        <div class="store-buttons">
+
+                            <a href="tel:+922135802028"
+                               class="store-call">
+                                Call Store
+                            </a>
+
+                            <a href="https://www.google.com/maps/search/?api=1&query=F-46+E+Street+Block+4+Clifton+Karachi+Pakistan"
+                               target="_blank"
+                               rel="noopener"
+                               class="store-direction">
+                                Directions
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- STORE 4 -->
+                <div class="store-card"
+                     data-name="prima watch company"
+                     data-area="bahadurabad">
+
+                    <div class="store-card-top">
+                        <span class="store-number">04</span>
+                        <span class="store-type">Watch Retail & Repair</span>
+                    </div>
+
+                    <div class="store-card-body">
+
+                        <h3>Prima Watch Company</h3>
+
+                        <p class="store-location">
+                            <span>📍</span>
+                            Snow White Chamber, Bahadur Shah
+                            Zafar Road, Karachi, Pakistan
+                        </p>
+
+                        <p class="store-description">
+                            A local watch retailer also known
+                            for watch repair and servicing.
+                        </p>
+
+                        <p class="store-phone">
+                            <span>☎</span>
+                            +92 323 3260565
+                        </p>
+
+                        <div class="store-buttons">
+
+                            <a href="tel:+923233260565"
+                               class="store-call">
+                                Call Store
+                            </a>
+
+                            <a href="https://www.google.com/maps/search/?api=1&query=Snow+White+Chamber+Bahadur+Shah+Zafar+Road+Karachi+Pakistan"
+                               target="_blank"
+                               rel="noopener"
+                               class="store-direction">
+                                Directions
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- STORE 5 -->
+                <div class="store-card"
+                     data-name="united watch company"
+                     data-area="saddar">
+
+                    <div class="store-card-top">
+                        <span class="store-number">05</span>
+                        <span class="store-type">Watch Retailer</span>
+                    </div>
+
+                    <div class="store-card-body">
+
+                        <h3>United Watch Co.</h3>
+
+                        <p class="store-location">
+                            <span>📍</span>
+                            735 Zaibunnisa Street,
+                            Saddar, Karachi, Pakistan
+                        </p>
+
+                        <p class="store-description">
+                            An established watch retailer
+                            located in the Saddar watch market.
+                        </p>
+
+                        <p class="store-phone">
+                            <span>☎</span>
+                            +92 300 2284087
+                        </p>
+
+                        <div class="store-buttons">
+
+                            <a href="tel:+923002284087"
+                               class="store-call">
+                                Call Store
+                            </a>
+
+                            <a href="https://www.google.com/maps/search/?api=1&query=735+Zaibunnisa+Street+Saddar+Karachi+Pakistan"
+                               target="_blank"
+                               rel="noopener"
+                               class="store-direction">
+                                Directions
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- STORE 6 -->
+                <div class="store-card"
+                     data-name="watch centre pakistan"
+                     data-area="gulistan e johar">
+
+                    <div class="store-card-top">
+                        <span class="store-number">06</span>
+                        <span class="store-type">Watch Retailer</span>
+                    </div>
+
+                    <div class="store-card-body">
+
+                        <h3>Watch Centre Pakistan</h3>
+
+                        <p class="store-location">
+                            <span>📍</span>
+                            SB-4, King's Palm Residency,
+                            Gulistan-e-Johar, Karachi, Pakistan
+                        </p>
+
+                        <p class="store-description">
+                            A watch retailer offering various
+                            international watch brands.
+                        </p>
+
+                        <p class="store-phone">
+                            <span>☎</span>
+                            +92 310 2233484
+                        </p>
+
+                        <div class="store-buttons">
+
+                            <a href="tel:+923102233484"
+                               class="store-call">
+                                Call Store
+                            </a>
+
+                            <a href="https://www.google.com/maps/search/?api=1&query=SB-4+Kings+Palm+Residency+Gulistan-e-Johar+Karachi+Pakistan"
+                               target="_blank"
+                               rel="noopener"
+                               class="store-direction">
+                                Directions
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+            <p class="no-results" id="noResults">
+                No stores found. Try another name or area.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAP SECTION -->
+    <section class="map-section">
+
+        <div class="container">
+
+            <div class="section-heading text-center">
+
+                <span class="section-subtitle">EXPLORE KARACHI</span>
+
+                <h2>Find Stores on the Map</h2>
+
+                <p>
+                    Explore watch stores across different
+                    areas of Karachi.
+                </p>
+
+            </div>
+
+            <div class="map-container">
+
+                <iframe
+                    src="https://www.google.com/maps?q=watch%20shops%20in%20Karachi%20Pakistan&output=embed"
+                    width="100%"
+                    height="450"
+                    style="border:0;"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen>
+                </iframe>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- VISIT SECTION -->
+    <section class="visit-section">
+
+        <div class="container text-center">
+
+            <span class="section-subtitle">YOUR NEXT TIMEPIECE AWAITS</span>
+
+            <h2>Discover the World of Fine Watches</h2>
+
+            <p>
+                Explore trusted watch retailers, discover
+                exceptional timepieces, and find professional
+                watch services around Karachi.
+            </p>
+
+            <a href="#store-list" class="gold-btn">
+                Explore Locations
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+
+
+
+
+
+
+
+<!-- footer start -->
+
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- COMPANY DETAILS -->
+        <div class="footer-section">
+            <h2>ALBERTO</h2>
+            <h5>WATCH COMPANY</h5>
+
+            <p>
+                Discover timeless luxury and elegance.
+                We provide premium watches with quality,
+                style and excellent craftsmanship.
+            </p>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#technology">Technology</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About Us</a>
+        </div>
+
+        <!-- OUR BRANDS -->
+        <div class="footer-section">
+            <h3>Our Brands</h3>
+
+            <a href="https://www.rolex.com/en-us">Rolex</a>
+            <a href="https://www.michaelkors.global/pk/en/">Michael Kors</a>
+            <a href="https://www.bulova.com/us/en/collection/mens-watches">Bulova</a>
+            <a href="https://citizenwatch.com/us/en/collection/mens">Citizen</a>
+        </div>
+
+        <!-- CONTACT DETAILS -->
+        <div class="footer-section">
+            <h3>Contact Us</h3>
+
+            <p>Email: info@albertowatches.com</p>
+            <p>Phone: +92 300 1234567</p>
+            <p>Address: Karachi, Pakistan</p>
+        </div>
+
+    </div>
+
+    <!-- SOCIAL MEDIA -->
+    <div class="footer-social">
+        <a href="https://www.facebook.com/">Facebook</a>
+        <a href="https://www.instagram.com/">Instagram</a>
+        <a href="https://www.youtube.com/">YouTube</a>
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+        <p>
+            © 2026 Alberto Watch Company.
+            All Rights Reserved.
+        </p>
+    </div>
+
+</footer>
+<!-- FOOTER END -->
+
+
+
+
+
+<!-- JAVASCRIPT FILE -->
+<script src="../JS/store.js"></script>
+
+</body>
+</html>

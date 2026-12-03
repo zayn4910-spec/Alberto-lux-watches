@@ -1,0 +1,468 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Alberto Watch Company</title>
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="../CSS/contact.css">
+</head>
+
+<body>
+
+
+<!-- NAVBAR START -->
+<nav class="navbar">
+<a href="home.html" class="navbar-logo">
+    <img src="images/web logo2.png"
+         alt="Alberto Watch Company Logo">
+</a>
+    <!-- MOBILE MENU BUTTON -->
+    <button class="menu-btn" onclick="toggleMenu()">
+        ☰
+    </button>
+
+    <!-- NAVIGATION LINKS -->
+    <ul class="nav-links" id="navLinks">
+
+        <li><a href="home.html">Home</a></li>
+
+        <li><a href="products.html">Products</a></li>
+
+        <li><a href="technology.html">Technology</a></li>
+
+        <li><a href="about.html">About Us</a></li>
+
+        <li><a href="contact.html">Contact Us</a></li>
+
+
+        <!-- DROPDOWN -->
+        <li class="dropdown">
+
+            <button onclick="toggleDropdown()" class="drop-btn">
+                More Pages ▼
+            </button>
+
+            <div class="dropdown-content" id="dropdownMenu">
+
+
+                <a href="compare.html">Compare Brands</a>
+
+                <a href="services.html">Repair & Services</a>
+
+                <a href="store.html">Store Locator</a>
+
+
+
+
+            </div>
+        </li>
+
+    </ul>
+
+</nav>
+<!-- NAVBAR END -->
+
+
+
+<!-- master card start -->
+
+
+
+<section class="contact-section">
+
+    <div class="contact-card">
+
+        <div class="contact-info">
+            <h1>GET IN TOUCH</h1>
+
+            <p class="subtitle">
+                TIMELESS STYLE. PERFECT SERVICE.
+            </p>
+
+            <p>
+                Have questions about our watches?
+                We are always here to help you.
+            </p>
+
+            <div class="info">
+                <h5>📍 OUR LOCATION</h5>
+                <p>Karachi, Pakistan</p>
+            </div>
+
+            <div class="info">
+                <h5>📧 EMAIL US</h5>
+                <p>support@luxewatches.com</p>
+            </div>
+
+            <div class="info">
+                <h5>📞 CALL US</h5>
+                <p>+92 300 1234567</p>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h2>CONTACT US</h2>
+            <p>Send us a message</p>
+
+            <form>
+               <input
+                type="text"
+                id="username"
+                placeholder="Your Name"
+                oninput="this.value = this.value.replace(/[^a-zA-Z\s]/g, '')"
+                required
+>
+
+                <input type="email"
+                placeholder="Your Email" required>
+
+                <input type="text"
+                placeholder="Subject">
+
+                <textarea rows="5"
+                placeholder="Your Message"
+                required></textarea>
+
+                <button type="submit">
+                    SEND MESSAGE →
+                </button>
+            </form>
+        </div>
+
+    </div>
+
+</section>
+<!-- master card end -->
+
+
+
+
+
+
+
+
+
+
+
+<!-- faq section -->
+<!-- FAQ SECTION START -->
+
+<section class="faq-section">
+
+    <div class="container">
+
+        <h1 class="faq-heading">FREQUENTLY ASKED QUESTIONS</h1>
+
+        <p class="faq-subtitle">
+            EVERYTHING YOU NEED TO KNOW ABOUT ALBERTO WATCH COMPANY
+        </p>
+
+        <div class="accordion" id="faqAccordion">
+
+            <!-- QUESTION 1 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqOne">
+
+                        Are your watches original?
+
+                    </button>
+                </h2>
+
+                <div id="faqOne"
+                class="accordion-collapse collapse"
+                data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+                        Yes! All our watches are 100% original
+                        and carefully selected to provide
+                        the best quality and style.
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- QUESTION 2 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqTwo">
+
+                        Do you offer a warranty?
+
+                    </button>
+                </h2>
+
+                <div id="faqTwo"
+                class="accordion-collapse collapse"
+                data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+                        Yes! Our watches come with a warranty.
+                        Please check the product details for
+                        warranty information.
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- QUESTION 3 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqThree">
+
+                        How can I track my order?
+
+                    </button>
+                </h2>
+
+                <div id="faqThree"
+                class="accordion-collapse collapse"
+                data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+                        You can contact our team with your
+                        order details to get information
+                        about your delivery.
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- QUESTION 4 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqFour">
+
+                        Can I return or exchange a watch?
+
+                    </button>
+                </h2>
+
+                <div id="faqFour"
+                class="accordion-collapse collapse"
+                data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+                        Yes! Returns and exchanges are subject
+                        to our return policy and product
+                        condition requirements.
+                    </div>
+
+                </div>
+            </div>
+
+
+            <!-- QUESTION 5 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqFive">
+
+                        Do you provide watch repair services?
+
+                    </button>
+                </h2>
+
+                <div id="faqFive"
+                class="accordion-collapse collapse"
+                data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+                        For repair and maintenance information,
+                        please visit our Repair & Services page.
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FAQ SECTION END -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- follow us page -->
+<!-- FOLLOW US SECTION START -->
+
+<section class="follow-section">
+
+    <h1 class="follow-heading">FOLLOW US</h1>
+
+    <p class="follow-subtitle">
+        STAY CONNECTED WITH ALBERTO WATCH COMPANY
+    </p>
+
+    <p class="follow-text">
+        Follow us on social media and discover
+        our latest luxury watch collections.
+    </p>
+
+    <div class="social-container">
+
+        <!-- INSTAGRAM -->
+        <a href="https://www.instagram.com/"
+        target="_blank" class="social-card">
+
+            <div class="social-icon">◎</div>
+            <h3>INSTAGRAM</h3>
+            <p>Explore our latest collections</p>
+
+        </a>
+
+
+        <!-- FACEBOOK -->
+        <a href="https://www.facebook.com/"
+        target="_blank" class="social-card">
+
+            <div class="social-icon">f</div>
+            <h3>FACEBOOK</h3>
+            <p>Stay updated with our news</p>
+
+        </a>
+
+
+        <!-- PINTEREST -->
+        <a href="https://www.pinterest.com/"
+        target="_blank" class="social-card">
+
+            <div class="social-icon">P</div>
+            <h3>PINTEREST</h3>
+            <p>Discover timeless inspiration</p>
+
+        </a>
+
+
+        <!-- YOUTUBE -->
+        <a href="https://www.youtube.com/"
+        target="_blank" class="social-card">
+
+            <div class="social-icon">▶</div>
+            <h3>YOUTUBE</h3>
+            <p>Watch our latest videos</p>
+
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FOLLOW US SECTION END -->
+
+
+
+
+<!-- 
+footer start -->
+
+
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- COMPANY DETAILS -->
+        <div class="footer-section">
+            <h2>ALBERTO</h2>
+            <h5>WATCH COMPANY</h5>
+
+            <p>
+                Discover timeless luxury and elegance.
+                We provide premium watches with quality,
+                style and excellent craftsmanship.
+            </p>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#technology">Technology</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About Us</a>
+        </div>
+
+        <!-- OUR BRANDS -->
+        <div class="footer-section">
+            <h3>Our Brands</h3>
+
+            <a href="https://www.rolex.com/en-us">Rolex</a>
+            <a href="https://www.michaelkors.global/pk/en/">Michael Kors</a>
+            <a href="https://www.bulova.com/us/en/collection/mens-watches">Bulova</a>
+            <a href="https://citizenwatch.com/us/en/collection/mens">Citizen</a>
+        </div>
+
+        <!-- CONTACT DETAILS -->
+        <div class="footer-section">
+            <h3>Contact Us</h3>
+
+            <p>Email: info@albertowatches.com</p>
+            <p>Phone: +92 300 1234567</p>
+            <p>Address: Karachi, Pakistan</p>
+        </div>
+
+    </div>
+
+    <!-- SOCIAL MEDIA -->
+    <div class="footer-social">
+        <a href="https://www.facebook.com/">Facebook</a>
+        <a href="https://www.instagram.com/">Instagram</a>
+        <a href="https://www.youtube.com/">YouTube</a>
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+        <p>
+            © 2026 Alberto Watch Company.
+            All Rights Reserved.
+        </p>
+    </div>
+
+</footer>
+<!-- FOOTER END -->
+
+
+
+
+<!-- JAVASCRIPT FILE -->
+<script src="../JS/contact.js"></script>
+
+</body>
+</html>

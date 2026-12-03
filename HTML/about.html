@@ -1,0 +1,460 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Alberto Watch Company</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CUSTOM CSS -->
+    <link rel="stylesheet" href="../CSS/about.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR START -->
+    <nav class="navbar">
+
+        <a href="home.html" class="navbar-logo">
+            <img src="images/web logo2.png" alt="Alberto Watch Company Logo">
+            <span class="brand-text">ALBERTO</span>
+        </a>
+
+        <!-- MOBILE MENU BUTTON -->
+        <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle Menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <!-- NAVIGATION LINKS -->
+        <ul class="nav-links" id="navLinks">
+
+
+        <li><a href="home.html">Home</a></li>
+
+        <li><a href="products.html">Products</a></li>
+
+        <li><a href="technology.html">Technology</a></li>
+
+        <li><a href="about.html">About Us</a></li>
+
+        <li><a href="contact.html">Contact Us</a></li>
+
+
+
+            <!-- DROPDOWN -->
+            <li class="dropdown">
+
+                <button onclick="toggleDropdown()" class="drop-btn">
+                    More Pages <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="dropdown-content" id="dropdownMenu">
+
+                <a href="compare.html">Compare Brands</a>
+
+                <a href="services.html">Repair & Services</a>
+
+                <a href="store.html">Store Locator</a>
+
+                <a href="about.html">About Us</a>
+
+                </div>
+
+            </li>
+        </ul>
+
+    </nav>
+    <!-- NAVBAR END -->
+
+
+    <!-- HERO / STORY SECTION START -->
+    <section class="story-section">
+
+        <div class="container">
+
+            <div class="story-card">
+
+                <span class="eyebrow-tag">HERITAGE & CRAFTSMANSHIP</span>
+
+                <h1 class="story-title">Our Story</h1>
+
+                <div class="gold-line"></div>
+
+                <h2 class="story-subtitle">ALBERTO WATCH COMPANY</h2>
+
+                <p class="story-lead">
+                    At Alberto Watch Company, we believe that a watch is more than just a timepiece.
+                    It is a symbol of elegance, confidence, and timeless style.
+                </p>
+
+                <p class="story-text">
+                    Our journey began with a passion for luxury watches and a vision to bring
+                    sophistication to every wrist. We carefully select watches that represent
+                    quality, craftsmanship, and perfection.
+                </p>
+
+                <p class="story-text">
+                    From classic designs to modern masterpieces, Alberto is dedicated to helping
+                    you make every moment unforgettable.
+                </p>
+
+                <div class="story-ending">
+                    <span>TIMELESS ELEGANCE. ENDLESS LEGACY.</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- HERO / STORY SECTION END -->
+
+
+    <!-- OUR ACHIEVEMENTS START -->
+    <section class="achievements-section">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <span class="eyebrow-tag">MILESTONES</span>
+
+                <h2 class="achievements-title">Our Achievements</h2>
+
+                <p class="achievements-description">
+                    Excellence and trust behind every second.
+                </p>
+
+                <div class="gold-line"></div>
+
+            </div>
+
+            <div class="achievement-grid">
+
+                <!-- CARD 1 -->
+                <div class="achievement-card">
+
+                    <div class="card-icon">
+                        <i class="fa-solid fa-users"></i>
+                    </div>
+
+                    <h3 class="achievement-number">500+</h3>
+
+                    <h4>Happy Customers</h4>
+
+                    <p>
+                        Building trust and lasting relationships with watch lovers around the world.
+                    </p>
+
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="achievement-card">
+
+                    <div class="card-icon">
+                        <i class="fa-regular fa-clock"></i>
+                    </div>
+
+                    <h3 class="achievement-number">50+</h3>
+
+                    <h4>Luxury Models</h4>
+
+                    <p>
+                        A curated collection of elegant watches crafted for every distinct style.
+                    </p>
+
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="achievement-card">
+
+                    <div class="card-icon">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+
+                    <h3 class="achievement-number">5+</h3>
+
+                    <h4>Years of Excellence</h4>
+
+                    <p>
+                        Dedicated to uncompromising quality, elegance, and timeless horology.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- OUR ACHIEVEMENTS END -->
+
+
+    <!-- OUR MISSION & VISION START -->
+    <section class="mission-vision-section">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <span class="eyebrow-tag">WHAT DRIVES US</span>
+
+                <h2 class="mission-vision-title">Our Mission & Vision</h2>
+
+                <p class="mission-vision-description">
+                    Defining luxury through passion, quality, and excellence.
+                </p>
+
+                <div class="gold-line"></div>
+
+            </div>
+
+            <div class="mission-vision-grid">
+
+                <!-- MISSION CARD -->
+                <div class="mission-card">
+
+                    <div class="mission-icon">
+                        <i class="fa-solid fa-bullseye"></i>
+                    </div>
+
+                    <h3>Our Mission</h3>
+
+                    <p>
+                        Our mission is to bring exceptional timepieces to watch lovers
+                        by offering elegant designs, outstanding quality, and a premium
+                        shopping experience. We aim to make luxury accessible through
+                        style, trust, and dedication.
+                    </p>
+
+                </div>
+
+                <!-- VISION CARD -->
+                <div class="vision-card">
+
+                    <div class="vision-icon">
+                        <i class="fa-solid fa-eye"></i>
+                    </div>
+
+                    <h3>Our Vision</h3>
+
+                    <p>
+                        Our vision is to become a trusted destination for luxury watches,
+                        inspiring confidence and sophistication in every customer.
+                        We strive to build a legacy where every moment is celebrated
+                        with timeless elegance.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- OUR MISSION & VISION END -->
+
+
+    <!-- WHY CHOOSE ALBERTO START -->
+    <section class="why-alberto-section">
+
+        <div class="container">
+
+            <div class="section-header">
+
+                <span class="eyebrow-tag">THE ALBERTO EXPERIENCE</span>
+
+                <h2 class="why-alberto-title">Why Choose Alberto?</h2>
+
+                <p class="why-alberto-description">
+                    More than watches, we deliver an experience of elegance.
+                </p>
+
+                <div class="gold-line"></div>
+
+            </div>
+
+            <div class="why-alberto-grid">
+
+                <!-- FEATURE 1 -->
+                <div class="why-card">
+
+                    <div class="why-icon">
+                        <i class="fa-solid fa-gem"></i>
+                    </div>
+
+                    <h3>Premium Quality</h3>
+
+                    <p>
+                        We value exceptional craftsmanship and carefully selected
+                        timepieces that represent quality and elegance.
+                    </p>
+
+                </div>
+
+                <!-- FEATURE 2 -->
+                <div class="why-card">
+
+                    <div class="why-icon">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+
+                    <h3>Trusted Selection</h3>
+
+                    <p>
+                        We focus on providing a dependable shopping experience
+                        and carefully selected luxury watch collections.
+                    </p>
+
+                </div>
+
+                <!-- FEATURE 3 -->
+                <div class="why-card">
+
+                    <div class="why-icon">
+                        <i class="fa-solid fa-crown"></i>
+                    </div>
+
+                    <h3>Timeless Elegance</h3>
+
+                    <p>
+                        Discover sophisticated designs that complement your
+                        personality and make every moment special.
+                    </p>
+
+                </div>
+
+                <!-- FEATURE 4 -->
+                <div class="why-card">
+
+                    <div class="why-icon">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <h3>Customer Satisfaction</h3>
+
+                    <p>
+                        Your satisfaction matters to us. We are dedicated to
+                        creating a smooth and memorable customer experience.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- WHY CHOOSE ALBERTO END -->
+
+
+    <!-- FOOTER START -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <!-- COMPANY DETAILS -->
+            <div class="footer-section brand-col">
+
+                <h2>ALBERTO</h2>
+                <h5>WATCH COMPANY</h5>
+
+                <p>
+                    Discover timeless luxury and elegance. We provide premium watches with
+                    unmatched quality, style, and excellent craftsmanship.
+                </p>
+
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div class="footer-section">
+
+                <h3>Quick Links</h3>
+
+                <a href="home.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="technology.html">Technology</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="about.html">About Us</a>
+
+            </div>
+
+            <!-- OUR BRANDS -->
+            <div class="footer-section">
+
+                <h3>Our Brands</h3>
+
+                <a href="https://www.rolex.com/en-us" target="_blank">Rolex</a>
+                <a href="https://www.michaelkors.global/pk/en/" target="_blank">Michael Kors</a>
+                <a href="https://www.bulova.com/us/en/collection/mens-watches" target="_blank">Bulova</a>
+                <a href="https://citizenwatch.com/us/en/collection/mens" target="_blank">Citizen</a>
+
+            </div>
+
+            <!-- CONTACT DETAILS -->
+            <div class="footer-section contact-col">
+
+                <h3>Contact Us</h3>
+
+                <p>
+                    <i class="fa-regular fa-envelope"></i>
+                    info@albertowatches.com
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-phone"></i>
+                    +92 300 1234567
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Karachi, Pakistan
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- SOCIAL MEDIA -->
+        <div class="footer-social">
+
+            <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="https://www.youtube.com/" target="_blank" aria-label="YouTube">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div class="footer-bottom">
+
+            <p>© 2026 Alberto Watch Company. All Rights Reserved.</p>
+
+        </div>
+
+    </footer>
+    <!-- FOOTER END -->
+
+
+    <!-- JAVASCRIPT FILE -->
+    <script src="../JS/about.js"></script>
+
+</body>
+</html>
+```

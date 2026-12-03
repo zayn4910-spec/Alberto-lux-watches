@@ -1,0 +1,779 @@
+
+/* web background */
+
+
+/* LUXURY DARK WEBSITE BACKGROUND */
+
+html {
+    background-color: #0b0b0b !important;
+}
+
+body {
+    background-color: #0b0b0b !important;
+    color: white;
+    margin: 0;
+}
+
+/* WATCH SECTION BACKGROUND */
+
+.watch-container {
+    background-color: #0b0b0b;
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+
+/* LUXURY GOLD GLOW */
+
+.heading {
+    background-color: #0b0b0b;
+    color: white;
+}
+
+.heading h1 {
+    color: gold;
+    text-shadow: 0 0 12px rgba(255, 215, 0, 0.5);
+}
+
+
+
+
+/* WATCH CONTAINER */
+
+.watch-container {
+    display: grid;
+    grid-template-columns: repeat(2, 400px);
+    justify-content: center;
+    gap: 35px;
+    padding: 35px 20px 50px;
+}
+
+
+/* WATCH CARD */
+
+.card {
+    background-color: #1c1c1c;
+    border: 1px solid #b89535;
+    border-radius: 15px;
+    overflow: hidden;
+    width: 400px;
+    transition: 0.3s;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 18px rgba(184, 149, 53, 0.5);
+}
+
+
+/* WATCH IMAGE */
+
+.card-img-top {
+    width: 100%;
+    height: 285px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* CARD CONTENT */
+
+.card-body {
+    padding: 25px;
+}
+
+.card-title {
+    color: gold;
+    font-size: 27px;
+    margin-bottom: 22px;
+}
+
+.card-text {
+    color: white;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.price {
+    color: gold;
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+
+/* VIEW DETAILS BUTTON */
+
+.btn-solid {
+    background-color: gold;
+    color: black;
+    padding: 12px 23px;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-solid:hover {
+    background-color: white;
+    box-shadow: 0 0 12px gold;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 900px) {
+    .watch-container {
+        grid-template-columns: repeat(2, minmax(0, 400px));
+    }
+
+    .card {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .watch-container {
+        grid-template-columns: minmax(0, 400px);
+    }
+}
+
+
+
+
+
+
+
+
+/* NAVBAR */
+
+
+.navbar {
+    width: 100%;
+    height: 178px;
+    background-color: #111111;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 4%;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 1000;
+}
+
+
+/* LOGO */
+
+.navbar-logo img {
+    width: 160px;
+    height: 145px;
+    object-fit: contain;
+    filter: drop-shadow(0 0 12px #d4af37);
+}
+
+
+/* NAVIGATION LINKS */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    position: relative;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffd700;
+}
+
+
+/* MORE PAGES BUTTON */
+
+.drop-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.drop-btn:hover {
+    color: #ffd700;
+}
+
+
+/* DROPDOWN MENU */
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 35px;
+    right: 0;
+    width: 225px;
+    background-color: #1b1b1b;
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+    padding: 12px 0;
+    box-shadow: 0 5px 20px rgba(212,175,55,0.2);
+}
+
+
+/* DROPDOWN LINKS */
+
+.dropdown-content a {
+    display: block;
+    color: white;
+    padding: 13px 27px;
+    font-size: 19px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.dropdown-content a:hover {
+    background-color: #292929;
+    color: #ffd700;
+    padding-left: 33px;
+}
+
+
+/* SHOW DROPDOWN */
+
+.dropdown-content.show {
+    display: block;
+}
+
+
+/* MOBILE MENU BUTTON */
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: #ffd700;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 750px) {
+
+    .navbar {
+        height: auto;
+        min-height: 120px;
+        flex-wrap: wrap;
+        padding: 10px 20px;
+    }
+
+    .navbar-logo img {
+        width: 120px;
+        height: 100px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 20px 0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .dropdown-content {
+        position: relative;
+        top: 10px;
+        right: auto;
+        width: 225px;
+    }
+}
+
+
+
+/* navbar end */
+
+
+
+
+
+/* master card  */
+
+
+
+.contact-section {
+    background-color: #101010;
+    padding: 80px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-card {
+    width: 100%;
+    max-width: 1100px;
+    display: flex;
+    background-color: #1c1c1c;
+    border: 1px solid #b89552;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 0 30px rgba(184,149,82,0.15);
+}
+
+.contact-info {
+    width: 45%;
+    padding: 55px 40px;
+    background: linear-gradient(145deg, #252525, #111111);
+    color: white;
+}
+
+.contact-info h1 {
+    color: #d4af67;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.subtitle {
+    color: #d4af67;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 30px;
+}
+
+.contact-info p {
+    color: #cccccc;
+    line-height: 1.7;
+}
+
+.info {
+    margin-top: 30px;
+}
+
+.info h5 {
+    color: #d4af67;
+    font-size: 15px;
+}
+
+.contact-form {
+    width: 55%;
+    padding: 55px 45px;
+    color: white;
+}
+
+.contact-form h2 {
+    color: #d4af67;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.contact-form p {
+    color: #aaa;
+    margin-bottom: 25px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 18px;
+    background-color: #292929;
+    border: 1px solid #444;
+    border-radius: 7px;
+    color: white;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #d4af67;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 15px;
+    background-color: #c5a15b;
+    color: black;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #e6c783;
+    box-shadow: 0 0 20px #c5a15b;
+}
+
+@media (max-width: 768px) {
+    .contact-card {
+        flex-direction: column;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+        padding: 35px 25px;
+    }
+}
+
+
+/* master card end */
+
+
+
+
+
+
+/* FAQ section */
+
+
+
+/* FAQ SECTION */
+
+.faq-section {
+    background-color: #101010;
+    padding: 80px 20px;
+}
+
+.faq-heading {
+    color: #d4af67;
+    text-align: center;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.faq-subtitle {
+    color: #aaa;
+    text-align: center;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 45px;
+}
+
+.faq-section .accordion {
+    max-width: 900px;
+    margin: auto;
+}
+
+.faq-section .accordion-item {
+    background-color: #1c1c1c;
+    border: 1px solid #b89552;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.faq-section .accordion-button {
+    background-color: #1c1c1c;
+    color: #d4af67;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 22px;
+    box-shadow: none;
+}
+
+.faq-section .accordion-button:not(.collapsed) {
+    background-color: #292929;
+    color: #e6c783;
+}
+
+.faq-section .accordion-button::after {
+    filter: brightness(0) saturate(100%)
+            invert(77%) sepia(30%) saturate(500%)
+            hue-rotate(5deg);
+}
+
+.faq-section .accordion-body {
+    background-color: #202020;
+    color: #cccccc;
+    line-height: 1.8;
+    padding: 22px;
+    border-top: 1px solid #b89552;
+}
+
+@media (max-width: 768px) {
+
+    .faq-heading {
+        font-size: 25px;
+    }
+
+    .faq-subtitle {
+        font-size: 11px;
+    }
+
+    .faq-section {
+        padding: 50px 15px;
+    }
+
+}
+
+/* FAQ section ends */
+
+
+
+
+
+/* follow us section */
+
+
+/* FOLLOW US SECTION */
+
+.follow-section {
+    background-color: #101010;
+    padding: 70px 20px 85px;
+    text-align: center;
+}
+
+.follow-heading {
+    color: #d4af67;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.follow-subtitle {
+    color: #aaa;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.follow-text {
+    color: #ccc;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.social-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.social-card {
+    background-color: #1c1c1c;
+    border: 1px solid #b89552;
+    border-radius: 12px;
+    padding: 30px 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px rgba(212, 175, 103, 0.35);
+    background-color: #292929;
+}
+
+.social-icon {
+    color: #d4af67;
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.social-card h3 {
+    color: #d4af67;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.social-card p {
+    color: #aaa;
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+    .social-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .follow-heading {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 450px) {
+    .social-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* follow us sec ends */
+
+
+
+
+/* FOOTER */
+.footer {
+    background-color: #111;
+    color: white;
+    padding: 50px 30px 15px;
+    margin-top: 50px;
+    border-top: 2px solid #d4af37;
+}
+
+/* FOOTER CONTAINER */
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* FOOTER SECTIONS */
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+}
+
+/* COMPANY NAME */
+.footer-section h2 {
+    color: #d4af37;
+    letter-spacing: 4px;
+    margin-bottom: 5px;
+}
+
+.footer-section h5 {
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+/* HEADINGS */
+.footer-section h3 {
+    color: #d4af37;
+    margin-bottom: 18px;
+}
+
+/* PARAGRAPHS */
+.footer-section p {
+    color: #ccc;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+/* LINKS */
+.footer-section a {
+    display: block;
+    color: #ccc;
+    text-decoration: none;
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
+
+.footer-section a:hover {
+    color: #ffd700;
+    padding-left: 5px;
+}
+
+/* SOCIAL MEDIA */
+.footer-social {
+    text-align: center;
+    margin-top: 35px;
+    padding: 20px;
+    border-top: 1px solid #444;
+}
+
+.footer-social a {
+    color: #d4af37;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+.footer-social a:hover {
+    color: white;
+}
+
+/* COPYRIGHT */
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #444;
+    padding-top: 15px;
+    margin-top: 10px;
+}
+
+.footer-bottom p {
+    color: #999;
+    font-size: 14px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-section {
+        width: 100%;
+    }
+}
+
+/* footer end */
+
+/* logo */
+
+/* ALBERTO WEBSITE LOGO */
+
+.navbar-logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.navbar-logo img {
+    width: 110px;
+    height: 100px;
+    object-fit: contain;
+    filter: drop-shadow(0 0 10px gold);
+    transition: 0.3s ease;
+}
+
+/* LOGO HOVER EFFECT */
+
+.navbar-logo img:hover {
+    transform: scale(1.08);
+    filter: drop-shadow(0 0 18px gold);
+}
+
+/* MOBILE LOGO */
+
+@media (max-width: 768px) {
+    .navbar-logo img {
+        width: 85px;
+        height: 80px;
+    }
+}
+/* logo end */
+

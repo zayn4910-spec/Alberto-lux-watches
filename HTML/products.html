@@ -1,0 +1,412 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Alberto Watch Company</title>
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="../CSS/products.css">
+</head>
+
+<body>
+
+
+
+<!-- NAVBAR START -->
+<nav class="navbar">
+<a href="home.html" class="navbar-logo">
+    <img src="images/web logo2.png"
+         alt="Alberto Watch Company Logo">
+</a>
+    <!-- MOBILE MENU BUTTON -->
+    <button class="menu-btn" onclick="toggleMenu()">
+        ☰
+    </button>
+
+    <!-- NAVIGATION LINKS -->
+    <ul class="nav-links" id="navLinks">
+
+        <li><a href="home.html">Home</a></li>
+
+        <li><a href="products.html">Products</a></li>
+
+        <li><a href="technology.html">Technology</a></li>
+
+        <li><a href="about.html">About Us</a></li>
+
+        <li><a href="contact.html">Contact Us</a></li>
+
+        <!-- DROPDOWN -->
+        <li class="dropdown">
+
+            <button onclick="toggleDropdown()" class="drop-btn">
+                More Pages ▼
+            </button>
+
+            <div class="dropdown-content" id="dropdownMenu">
+
+                <a href="compare.html">Compare Brands</a>
+
+                <a href="store.html">Store Locator</a>
+
+                <a href="services.html">Repair & Services</a>
+
+            </div>
+        </li>
+
+    </ul>
+
+</nav>
+<!-- NAVBAR END -->
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alberto Watch Company</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- WATCH card SECTION -->
+
+    <section class="watches-section" id="watches">
+
+        <h1 class="watch-heading">OUR PREMIUM WATCHES</h1>
+
+        <p class="watch-subheading">
+            Discover timeless elegance and luxury.
+        </p>
+
+        <!-- CART BUTTON -->
+
+        <div class="cart-top">
+            <button id="openCart" class="cart-top-btn">
+                <span>🛒 My Cart</span>
+                <span id="cartCount">0</span>
+            </button>
+        </div>
+
+        <div class="watch-container">
+
+            <!-- ROLEX -->
+            <div class="watch-card">
+                <img src="images/rolex.jpg" alt="Rolex Watch">
+                <div class="watch-body">
+                    <h4>Rolex</h4>
+                    <p>Experience timeless luxury and outstanding craftsmanship.</p>
+                    <h5>Rs. 200,000</h5>
+
+                    <button class="view-details"
+                        data-name="Rolex"
+                        data-price="200000"
+                        data-image="images/rolex.jpg"
+                        data-description="Experience timeless luxury and outstanding craftsmanship.">
+                        View Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- MICHAEL KORS -->
+            <div class="watch-card">
+                <img src="images/Michael Kors.jpg" alt="Michael Kors Watch">
+                <div class="watch-body">
+                    <h4>Michael Kors</h4>
+                    <p>Modern fashion combined with stylish designs.</p>
+                    <h5>Rs. 5,500</h5>
+
+                    <button class="view-details"
+                        data-name="Michael Kors"
+                        data-price="5500"
+                        data-image="images/Michael Kors.jpg"
+                        data-description="Modern fashion combined with stylish designs.">
+                        View Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- BULOVA -->
+            <div class="watch-card">
+                <img src="images/Bulova.jpg" alt="Bulova Watch">
+                <div class="watch-body">
+                    <h4>Bulova</h4>
+                    <p>Precision, innovation and classic designs.</p>
+                    <h5>Rs. 5,500</h5>
+
+                    <button class="view-details"
+                        data-name="Bulova"
+                        data-price="5500"
+                        data-image="images/Bulova.jpg"
+                        data-description="Precision, innovation and classic designs.">
+                        View Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- CITIZEN -->
+            <div class="watch-card">
+                <img src="images/citizen.jpg" alt="Citizen Watch">
+                <div class="watch-body">
+                    <h4>Citizen</h4>
+                    <p>Eco-Drive watches powered by light technology.</p>
+                    <h5>Rs. 4,500</h5>
+
+                    <button class="view-details"
+                        data-name="Citizen"
+                        data-price="4500"
+                        data-image="images/citizen.jpg"
+                        data-description="Eco-Drive watches powered by light technology.">
+                        View Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- OMEGA -->
+            <div class="watch-card">
+                <img src="images/omega.jfif" alt="Omega Watch">
+                <div class="watch-body">
+                    <h4>Omega</h4>
+                    <p>Luxury, precision and elegant Swiss designs.</p>
+                    <h5>Rs. 85,000</h5>
+
+                    <button class="view-details"
+                        data-name="Omega"
+                        data-price="85000"
+                        data-image="images/omega.jfif"
+                        data-description="Luxury, precision and elegant Swiss designs.">
+                        View Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- CASIO -->
+            <div class="watch-card">
+                <img src="images/casio.jfif" alt="Casio Watch">
+                <div class="watch-body">
+                    <h4>Casio</h4>
+                    <p>Durability, advanced features and modern styles.</p>
+                    <h5>Rs. 12,000</h5>
+
+                    <button class="view-details"
+                        data-name="Casio"
+                        data-price="12000"
+                        data-image="images/casio.jfif"
+                        data-description="Durability, advanced features and modern styles.">
+                        View Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- SEIKO -->
+            <div class="watch-card">
+                <img src="images/seiko.jfif" alt="Seiko Watch">
+                <div class="watch-body">
+                    <h4>Seiko</h4>
+                    <p>Japanese craftsmanship with exceptional accuracy.</p>
+                    <h5>Rs. 6,000</h5>
+
+                    <button class="view-details"
+                        data-name="Seiko"
+                        data-price="6000"
+                        data-image="images/seiko.jfif"
+                        data-description="Japanese craftsmanship with exceptional accuracy.">
+                        View Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- TISSOT -->
+            <div class="watch-card">
+                <img src="images/tissot.jfif" alt="Tissot Watch">
+                <div class="watch-body">
+                    <h4>Tissot</h4>
+                    <p>Swiss elegance with a touch of sophistication.</p>
+                    <h5>Rs. 7,500</h5>
+
+                    <button class="view-details"
+                        data-name="Tissot"
+                        data-price="7500"
+                        data-image="images/tissot.jfif"
+                        data-description="Swiss elegance with a touch of sophistication.">
+                        View Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- PATEK PHILIPPE -->
+            <div class="watch-card">
+                <img src="images/patek.jfif" alt="Patek Philippe Watch">
+                <div class="watch-body">
+                    <h4>Patek Philippe</h4>
+                    <p>Exceptional Swiss craftsmanship and timeless luxury.</p>
+                    <h5>Rs. 200,000</h5>
+
+                    <button class="view-details"
+                        data-name="Patek Philippe"
+                        data-price="200000"
+                        data-image="images/patek.jfif"
+                        data-description="Exceptional Swiss craftsmanship and timeless luxury.">
+                        View Details
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- WATCH DETAILS POPUP -->
+
+    <div class="watch-modal" id="watchModal">
+
+        <div class="watch-modal-content">
+
+            <button class="modal-close" id="closeModal">&times;</button>
+
+            <div class="modal-watch-image">
+                <img src="" id="modalImage" alt="Selected Watch">
+            </div>
+
+            <div class="modal-watch-details">
+
+                <span class="modal-subtitle">
+                    ALBERTO WATCH COLLECTION
+                </span>
+
+                <h2 id="modalName">Watch Name</h2>
+
+                <p id="modalDescription" class="modal-description">
+                    Watch description.
+                </p>
+
+                <h3 id="modalPrice">Rs. 0</h3>
+
+                <div class="modal-buttons">
+
+                    <button id="addCart" class="add-cart-btn">
+                        Add to Cart
+                    </button>
+
+                    <button id="buyNow" class="buy-now-btn">
+                        Buy Now
+                    </button>
+
+                </div>
+
+                <p id="cartMessage" class="cart-message"></p>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- SHOPPING CART POPUP -->
+
+    <div class="cart-modal" id="cartModal">
+
+        <div class="cart-modal-content">
+
+            <button class="modal-close" id="closeCart">&times;</button>
+
+            <h2>MY SHOPPING CART</h2>
+
+            <div id="cartItems"></div>
+
+            <div class="cart-total">
+                Total: <span id="cartTotal">Rs. 0</span>
+            </div>
+
+            <button id="checkoutBtn" class="buy-now-btn">
+                Proceed to Checkout
+            </button>
+
+<!-- card code ends -->
+
+<!-- footer start -->
+
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- COMPANY DETAILS -->
+        <div class="footer-section">
+            <h2>ALBERTO</h2>
+            <h5>WATCH COMPANY</h5>
+
+            <p>
+                Discover timeless luxury and elegance.
+                We provide premium watches with quality,
+                style and excellent craftsmanship.
+            </p>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#technology">Technology</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About Us</a>
+        </div>
+
+        <!-- OUR BRANDS -->
+        <div class="footer-section">
+            <h3>Our Brands</h3>
+
+            <a href="https://www.rolex.com/en-us">Rolex</a>
+            <a href="https://www.michaelkors.global/pk/en/">Michael Kors</a>
+            <a href="https://www.bulova.com/us/en/collection/mens-watches">Bulova</a>
+            <a href="https://citizenwatch.com/us/en/collection/mens">Citizen</a>
+        </div>
+
+        <!-- CONTACT DETAILS -->
+        <div class="footer-section">
+            <h3>Contact Us</h3>
+
+            <p>Email: info@albertowatches.com</p>
+            <p>Phone: +92 300 1234567</p>
+            <p>Address: Karachi, Pakistan</p>
+        </div>
+
+    </div>
+
+    <!-- SOCIAL MEDIA -->
+    <div class="footer-social">
+        <a href="https://www.facebook.com/">Facebook</a>
+        <a href="https://www.instagram.com/">Instagram</a>
+        <a href="https://www.youtube.com/">YouTube</a>
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+        <p>
+            © 2026 Alberto Watch Company.
+            All Rights Reserved.
+        </p>
+    </div>
+
+</footer>
+<!-- FOOTER END -->
+
+
+
+
+<!-- JAVASCRIPT FILE -->
+<script src="../JS/product.js"></script>
+
+</body>
+</html>

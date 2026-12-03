@@ -1,0 +1,446 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Alberto Watch Company</title>
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="../CSS/home.css">
+</head>
+
+<body>
+
+
+
+<!-- NAVBAR START -->
+
+<nav class="navbar">
+
+    <!-- ROUND LOGO -->
+    <a href="home.html" class="navbar-logo">
+        <img src="images/web logo2.png"
+             alt="Alberto Watch Company">
+    </a>
+
+    <!-- MOBILE MENU BUTTON -->
+    <button class="menu-btn" onclick="toggleMenu()">
+        ☰
+    </button>
+
+    <!-- NAVIGATION LINKS -->
+    <ul class="nav-links" id="navLinks">
+
+        <li><a href="home.html">Home</a></li>
+
+        <li><a href="products.html">Products</a></li>
+
+        <li><a href="technology.html">Technology</a></li>
+
+        <li><a href="about.html">About Us</a></li>
+
+        <li><a href="contact.html">Contact Us</a></li>
+
+        <!-- DROPDOWN -->
+        <li class="dropdown">
+
+            <button class="drop-btn" onclick="toggleDropdown()">
+                More Pages <span>▼</span>
+            </button>
+
+            <div class="dropdown-content" id="dropdownMenu">
+
+                <a href="compare.html">Compare Brands</a>
+
+                <a href="services.html">Repair & Services</a>
+
+                <a href="store.html">Store Locator</a>
+
+            </div>
+
+        </li>
+
+    </ul>
+
+</nav>
+
+<!-- NAVBAR END -->
+
+
+
+<!-- LUXURY WATCH CAROUSEL -->
+
+<section class="luxury-carousel-section">
+
+    <div id="watchCarousel" class="luxury-carousel">
+
+        <div class="carousel-track">
+
+            <!-- ROLEX -->
+            <div class="watch-slide active">
+                <div class="watch-slide-content">
+                    <div class="watch-image-box">
+                        <img src="images/rolex.jpg" alt="Rolex Watch">
+                    </div>
+
+                    <div class="watch-info">
+                        <span class="watch-label">EXCLUSIVE COLLECTION</span>
+                        <h2>Rolex</h2>
+                        <p>Luxury Timepieces</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MICHAEL KORS -->
+            <div class="watch-slide">
+                <div class="watch-slide-content">
+                    <div class="watch-image-box">
+                        <img src="images/Michael Kors.jpg" alt="Michael Kors Watch">
+                    </div>
+
+                    <div class="watch-info">
+                        <span class="watch-label">FASHION COLLECTION</span>
+                        <h2>Michael Kors</h2>
+                        <p>Modern Elegance</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BULOVA -->
+            <div class="watch-slide">
+                <div class="watch-slide-content">
+                    <div class="watch-image-box">
+                        <img src="images/Bulova.jpg" alt="Bulova Watch">
+                    </div>
+
+                    <div class="watch-info">
+                        <span class="watch-label">PREMIUM COLLECTION</span>
+                        <h2>Bulova</h2>
+                        <p>Precision and Innovation</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CITIZEN -->
+            <div class="watch-slide">
+                <div class="watch-slide-content">
+                    <div class="watch-image-box">
+                        <img src="images/citizen.jpg" alt="Citizen Watch">
+                    </div>
+
+                    <div class="watch-info">
+                        <span class="watch-label">ECO-DRIVE COLLECTION</span>
+                        <h2>Citizen</h2>
+                        <p>Powered by Light</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- OMEGA -->
+            <div class="watch-slide">
+                <div class="watch-slide-content">
+                    <div class="watch-image-box">
+                        <img src="images/omega.jfif" alt="Omega Watch">
+                    </div>
+
+                    <div class="watch-info">
+                        <span class="watch-label">SWISS COLLECTION</span>
+                        <h2>Omega</h2>
+                        <p>Timeless Excellence</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CASIO -->
+            <div class="watch-slide">
+                <div class="watch-slide-content">
+                    <div class="watch-image-box">
+                        <img src="images/casio.jfif" alt="Casio Watch">
+                    </div>
+
+                    <div class="watch-info">
+                        <span class="watch-label">SPORTS COLLECTION</span>
+                        <h2>Casio</h2>
+                        <p>Innovation and Durability</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- NAVIGATION BUTTONS -->
+
+        <button class="carousel-arrow prev-arrow"
+                onclick="changeWatch(-1)">
+            &#10094;
+        </button>
+
+        <button class="carousel-arrow next-arrow"
+                onclick="changeWatch(1)">
+            &#10095;
+        </button>
+
+        <!-- DOTS -->
+
+        <div class="carousel-dots">
+            <button class="carousel-dot active" onclick="goToWatch(0)"></button>
+            <button class="carousel-dot" onclick="goToWatch(1)"></button>
+            <button class="carousel-dot" onclick="goToWatch(2)"></button>
+            <button class="carousel-dot" onclick="goToWatch(3)"></button>
+            <button class="carousel-dot" onclick="goToWatch(4)"></button>
+            <button class="carousel-dot" onclick="goToWatch(5)"></button>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- coraesal code ends -->
+
+
+<!-- PREMIUM WATCH CARDS CODE -->
+
+<h2 class="watch-heading">Our Premium Watches</h2>
+
+<div class="watch-container">
+
+    <!-- ROLEX -->
+    <section class="card" style="max-width: 320px">
+        <img src="images/rolex.jpg" class="card-img-top" alt="Rolex Watch">
+        <div class="card-body">
+            <h4 class="card-title">Rolex</h4>
+            <p class="card-text">
+                Rolex offers luxury watches with premium
+                quality and timeless designs.
+            </p>
+            <button class="btn btn-luxury view-details"
+                data-name="Rolex"
+                data-price="250000"
+                data-image="images/rolex.jpg">
+                View Details
+            </button>
+        </div>
+    </section>
+
+    <!-- MICHAEL KORS -->
+    <section class="card" style="max-width: 320px">
+        <img src="images/Michael Kors.jpg" class="card-img-top" alt="Michael Kors Watch">
+        <div class="card-body">
+            <h4 class="card-title">Michael Kors</h4>
+            <p class="card-text">
+                Michael Kors watches combine modern
+                fashion with stylish designs.
+            </p>
+            <button class="btn btn-luxury view-details"
+                data-name="Michael Kors"
+                data-price="45000"
+                data-image="images/Michael Kors.jpg">
+                View Details
+            </button>
+        </div>
+    </section>
+
+    <!-- BULOVA -->
+    <section class="card" style="max-width: 320px">
+        <img src="images/Bulova.jpg" class="card-img-top" alt="Bulova Watch">
+        <div class="card-body">
+            <h4 class="card-title">Bulova</h4>
+            <p class="card-text">
+                Bulova is known for precision,
+                innovation and classic designs.
+            </p>
+            <button class="btn btn-luxury view-details"
+                data-name="Bulova"
+                data-price="65000"
+                data-image="images/Bulova.jpg">
+                View Details
+            </button>
+        </div>
+    </section>
+
+    <!-- CITIZEN -->
+    <section class="card" style="max-width: 320px">
+        <img src="images/citizen.jpg" class="card-img-top" alt="Citizen Watch">
+        <div class="card-body">
+            <h4 class="card-title">Citizen</h4>
+            <p class="card-text">
+                Citizen Eco-Drive watches use light
+                to power their technology.
+            </p>
+            <button class="btn btn-luxury view-details"
+                data-name="Citizen"
+                data-price="55000"
+                data-image="images/citizen.jpg">
+                View Details
+            </button>
+        </div>
+    </section>
+
+    <!-- OMEGA -->
+    <section class="card" style="max-width: 320px">
+        <img src="images/omega.jfif" class="card-img-top" alt="Omega Watch">
+        <div class="card-body">
+            <h4 class="card-title">Omega</h4>
+            <p class="card-text">
+                Omega watches are famous for luxury,
+                precision and elegant Swiss designs.
+            </p>
+            <button class="btn btn-luxury view-details"
+                data-name="Omega"
+                data-price="180000"
+                data-image="images/omega.jfif">
+                View Details
+            </button>
+        </div>
+    </section>
+
+    <!-- CASIO -->
+    <section class="card" style="max-width: 320px">
+        <img src="images/casio.jfif" class="card-img-top" alt="Casio Watch">
+        <div class="card-body">
+            <h4 class="card-title">Casio</h4>
+            <p class="card-text">
+                Casio watches offer durability,
+                advanced features and modern styles.
+            </p>
+            <button class="btn btn-luxury view-details"
+                data-name="Casio"
+                data-price="18000"
+                data-image="images/casio.jfif">
+                View Details
+            </button>
+        </div>
+    </section>
+
+</div>
+
+
+<!-- WATCH DETAILS POPUP -->
+
+<div class="watch-modal" id="watchModal">
+
+    <div class="watch-modal-content">
+
+        <button class="modal-close" id="closeModal">&times;</button>
+
+        <div class="modal-watch-image">
+            <img src="" id="modalImage" alt="Selected Watch">
+        </div>
+
+        <div class="modal-watch-details">
+
+            <span class="modal-subtitle">ALBERTO WATCH COLLECTION</span>
+
+            <h2 id="modalName">Rolex</h2>
+
+            <p class="modal-description">
+                Experience luxury, elegance and outstanding
+                craftsmanship with this premium timepiece.
+            </p>
+
+            <h3 id="modalPrice">Rs. 250,000</h3>
+
+            <div class="modal-buttons">
+
+                <button class="add-cart-btn" id="addCart">
+                    Add to Cart
+                </button>
+
+                <button class="buy-now-btn" id="buyNow">
+                    Buy Now
+                </button>
+
+            </div>
+
+            <p class="cart-message" id="cartMessage"></p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- card code ends -->
+
+
+<!-- footer start -->
+
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- COMPANY DETAILS -->
+        <div class="footer-section">
+            <h2>ALBERTO</h2>
+            <h5>WATCH COMPANY</h5>
+
+            <p>
+                Discover timeless luxury and elegance.
+                We provide premium watches with quality,
+                style and excellent craftsmanship.
+            </p>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#technology">Technology</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About Us</a>
+        </div>
+
+        <!-- OUR BRANDS -->
+        <div class="footer-section">
+            <h3>Our Brands</h3>
+
+            <a href="https://www.rolex.com/en-us">Rolex</a>
+            <a href="https://www.michaelkors.global/pk/en/">Michael Kors</a>
+            <a href="https://www.bulova.com/us/en/collection/mens-watches">Bulova</a>
+            <a href="https://citizenwatch.com/us/en/collection/mens">Citizen</a>
+        </div>
+
+        <!-- CONTACT DETAILS -->
+        <div class="footer-section">
+            <h3>Contact Us</h3>
+
+            <p>Email: info@albertowatches.com</p>
+            <p>Phone: +92 300 1234567</p>
+            <p>Address: Karachi, Pakistan</p>
+        </div>
+
+    </div>
+
+    <!-- SOCIAL MEDIA -->
+    <div class="footer-social">
+        <a href="https://www.facebook.com/">Facebook</a>
+        <a href="https://www.instagram.com/">Instagram</a>
+        <a href="https://www.youtube.com/">YouTube</a>
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+        <p>
+            © 2026 Alberto Watch Company.
+            All Rights Reserved.
+        </p>
+    </div>
+
+</footer>
+<!-- FOOTER END -->
+
+
+
+
+
+<!-- JAVASCRIPT FILE -->
+<script src="../JS/home.js"></script>
+
+</body>
+</html>

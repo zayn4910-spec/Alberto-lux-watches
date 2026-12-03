@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Alberto Watch Company</title>
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="../CSS/compare.css">
+</head>
+
+<body>
+
+
+<!-- NAVBAR START -->
+<nav class="navbar">
+<a href="home.html" class="navbar-logo">
+    <img src="images/web logo2.png"
+         alt="Alberto Watch Company Logo">
+</a>
+    <!-- MOBILE MENU BUTTON -->
+    <button class="menu-btn" onclick="toggleMenu()">
+        ☰
+    </button>
+
+    <!-- NAVIGATION LINKS -->
+    <ul class="nav-links" id="navLinks">
+
+        <li><a href="home.html">Home</a></li>
+
+        <li><a href="products.html">Products</a></li>
+
+        <li><a href="technology.html">Technology</a></li>
+
+        <li><a href="about.html">About Us</a></li>
+
+        <li><a href="contact.html">Contact Us</a></li>
+
+        <!-- DROPDOWN -->
+        <li class="dropdown">
+
+            <button onclick="toggleDropdown()" class="drop-btn">
+                More Pages ▼
+            </button>
+
+            <div class="dropdown-content" id="dropdownMenu">
+
+  
+                <a href="compare.html">Compare Brands</a>
+
+                <a href="services.html">Repair & Services</a>
+
+                <a href="store.html">Store Locator</a>
+
+
+            </div>
+        </li>
+
+    </ul>
+
+</nav>
+<!-- NAVBAR END -->
+
+<!-- compare code starts -->
+
+    <main>
+
+        <section class="compare-hero">
+            <div class="container text-center">
+
+                <p class="hero-small">ALBERTO WATCH COMPANY</p>
+
+                <h1>THE ART OF <span>COMPARISON</span></h1>
+
+                <p class="hero-description">
+                    Two exceptional timepieces. One perfect choice.
+                    Discover the watch that matches your style.
+                </p>
+
+                <div class="gold-line"></div>
+
+            </div>
+        </section>
+
+
+        <section class="watch-selection">
+            <div class="container">
+
+                <div class="section-heading text-center">
+                    <p>FIND YOUR PERFECT TIMEPIECE</p>
+                    <h2>Select Your <span>Watches</span></h2>
+                    <div class="gold-line"></div>
+                </div>
+
+                <div class="row g-4 justify-content-center">
+
+                    <div class="col-lg-5">
+                        <div class="selection-card">
+
+                            <p class="watch-number">TIMEPIECE I</p>
+
+                            <div class="watch-image">
+                                <img id="imageOne"
+                                     src="images/rolex.jpg"
+                                     alt="First selected watch"
+                                     onerror="this.style.display='none'">
+                                <span class="image-placeholder">ALBERTO</span>
+                            </div>
+
+                            <label for="watchOne">Choose First Watch</label>
+
+                            <select id="watchOne" class="form-select">
+                            </select>
+
+                        </div>
+                    </div>
+
+
+                    <div class="col-lg-5">
+                        <div class="selection-card">
+
+                            <p class="watch-number">TIMEPIECE II</p>
+
+                            <div class="watch-image">
+                                <img id="imageTwo"
+                                     src="images/Michael Kors.jpg"
+                                     alt="Second selected watch"
+                                     onerror="this.style.display='none'">
+                                <span class="image-placeholder">ALBERTO</span>
+                            </div>
+
+                            <label for="watchTwo">Choose Second Watch</label>
+
+                            <select id="watchTwo" class="form-select">
+                            </select>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="priority-box">
+
+                    <label for="priority">
+                        WHAT MATTERS MOST TO YOU?
+                    </label>
+
+                    <select id="priority" class="form-select">
+                        <option value="overall">Best Overall</option>
+                        <option value="value">Value for Money</option>
+                        <option value="quality">Quality</option>
+                        <option value="durability">Durability</option>
+                        <option value="style">Design & Style</option>
+                    </select>
+
+                </div>
+
+
+                <div class="text-center compare-button-area">
+
+                    <button id="compareButton" class="compare-btn">
+                        COMPARE TIMEPIECES
+                        <span>→</span>
+                    </button>
+
+                    <p id="errorMessage" class="error-message"></p>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <section id="comparisonResults" class="comparison-results">
+
+            <div class="container">
+
+                <div class="section-heading text-center">
+                    <p>THE DETAILS MATTER</p>
+                    <h2>THE <span>COMPARISON</span></h2>
+                    <div class="gold-line"></div>
+                </div>
+
+                <div id="comparisonCards" class="row g-4 mb-5">
+                </div>
+
+
+                <div class="table-responsive comparison-table-wrapper">
+
+                    <table class="table comparison-table">
+
+                        <thead>
+                            <tr>
+                                <th>SPECIFICATIONS</th>
+                                <th id="tableWatchOne">WATCH ONE</th>
+                                <th id="tableWatchTwo">WATCH TWO</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="comparisonTable">
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+                <div id="winnerSection" class="winner-section">
+
+                    <p class="winner-label">ALBERTO'S RECOMMENDATION</p>
+
+                    <h2>THE BETTER CHOICE</h2>
+
+                    <h3 id="winnerName"></h3>
+
+                    <p id="winnerReason"></p>
+
+                    <div class="winner-score">
+                        <span id="winnerScore"></span>
+                        <small>BUYING SCORE</small>
+                    </div>
+
+                    <p id="otherReason" class="other-reason"></p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+<!-- compare code ends -->
+
+
+
+<!-- footer start -->
+
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- COMPANY DETAILS -->
+        <div class="footer-section">
+            <h2>ALBERTO</h2>
+            <h5>WATCH COMPANY</h5>
+
+            <p>
+                Discover timeless luxury and elegance.
+                We provide premium watches with quality,
+                style and excellent craftsmanship.
+            </p>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#technology">Technology</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About Us</a>
+        </div>
+
+        <!-- OUR BRANDS -->
+        <div class="footer-section">
+            <h3>Our Brands</h3>
+
+            <a href="https://www.rolex.com/en-us">Rolex</a>
+            <a href="https://www.michaelkors.global/pk/en/">Michael Kors</a>
+            <a href="https://www.bulova.com/us/en/collection/mens-watches">Bulova</a>
+            <a href="https://citizenwatch.com/us/en/collection/mens">Citizen</a>
+        </div>
+
+        <!-- CONTACT DETAILS -->
+        <div class="footer-section">
+            <h3>Contact Us</h3>
+
+            <p>Email: info@albertowatches.com</p>
+            <p>Phone: +92 300 1234567</p>
+            <p>Address: Karachi, Pakistan</p>
+        </div>
+
+    </div>
+
+    <!-- SOCIAL MEDIA -->
+    <div class="footer-social">
+        <a href="https://www.facebook.com/">Facebook</a>
+        <a href="https://www.instagram.com/">Instagram</a>
+        <a href="https://www.youtube.com/">YouTube</a>
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+        <p>
+            © 2026 Alberto Watch Company.
+            All Rights Reserved.
+        </p>
+    </div>
+
+</footer>
+<!-- FOOTER END -->
+
+
+
+
+
+<!-- JAVASCRIPT FILE -->
+<script src="../JS/compare.js"></script>
+
+</body>
+</html>
